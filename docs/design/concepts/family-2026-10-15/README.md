@@ -7,6 +7,11 @@ They run in the harness at `apps/desktop/ui-harness/family-concepts/`. The 54
 frames here are the record. `compare.html` lays them out by state beside the
 current shipped Mac app where a capture of that state exists.
 
+> 2026-12-01: the 36 frames of concepts 1 and 3, and the five shipped-app
+> captures `compare.html` showed beside them, left the working tree and are in
+> Git history. The 18 Rail frames (`2-*.png`) stay, because `DESIGN.md` names
+> them as the reference. See [media-in-history.md](../../../media-in-history.md).
+
 **Every meeting, note, time and transcript line in these concepts is invented.**
 None of it comes from a real recording. Each frame says so in its corner.
 

@@ -6,6 +6,10 @@ on its six representative states. They run live in the **Yawn Concepts** app
 (`spike/ipad-concepts/`), where a finger writes on every page; the frames here
 are the record.
 
+> 2026-12-01: the 44 frames left the working tree and are in Git history. See
+> [media-in-history.md](../../../media-in-history.md) for the commit and how to
+> read one. The text below still describes them.
+
 **Every meeting, note, time and transcript line in these concepts is invented.**
 None of it comes from a real recording. The app labels it the same way.
 

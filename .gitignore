@@ -50,3 +50,7 @@ spike/**/scores.json
 # Local Cloudflare CLI cache
 .wrangler/
 scripts/.bin/
+
+# Harness comparison frames; each folder's capture.sh rebuilds them (docs/media-in-history.md)
+apps/desktop/ui-harness/concepts/out/
+apps/desktop/ui-harness/visual-treatments/out/
