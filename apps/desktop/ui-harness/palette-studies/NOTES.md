@@ -1,5 +1,9 @@
 # Softer dark palettes
 
+> 2026-12-01: the screenshots of this study left the working tree and are in Git
+> history (`docs/media-in-history.md`). `index.html` shows empty tiles until
+> they are restored. The JSON receipts and the notes below are unchanged.
+
 Status: Nino selected Lavender Haze on 2026-09-08. Applied to production dark
 tokens in this working tree; these captures preserve the original comparison.
 Baseline: production dark tokens at `02f8500`, with the current layout fixes.

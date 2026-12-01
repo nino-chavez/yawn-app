@@ -14,8 +14,10 @@ Serve: `preview apps/desktop/ui-harness/concepts 8791`, then
 `http://localhost:8791/a/index.html?state=1&theme=dark`.
 Capture all 24 frames and the comparison sheet: `./capture.sh`.
 
-`out/` holds the 24 captured frames the selection was made from; `compare.html`
-lays them out by state. B and C are kept, not deleted, so the comparison
+`out/` is not tracked: `./capture.sh` writes the 24 frames into it, and
+`compare.html` lays them out by state. The frames the selection was made from
+left the tree on 2026-12-01 and are in Git history
+(`docs/media-in-history.md`). B and C are kept, not deleted, so the comparison
 stays inspectable. Capture notes: each frame needs its own navigate, viewport
 override, screenshot sequence (the override does not survive a navigation),
 and parallel agents need a distinct `BROWSE_SESSION` or they share one tab.

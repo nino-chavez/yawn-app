@@ -57,3 +57,8 @@ states at 1080 × 900. The transcript-only frame includes the real “No meeting
 note yet.” / Generate note hierarchy rather than treating it as a variation of
 the generated-note sparse frame. Open `compare.html` through the preview URL
 printed by the script to review the 32 active and baseline frames on one surface.
+
+`out/` is not tracked. Run `./capture.sh` before opening `compare.html`. The
+frames captured for the 2026-09-03 selection, including those of the four
+rejected treatments, left the tree on 2026-12-01 and are in Git history
+(`docs/media-in-history.md`).

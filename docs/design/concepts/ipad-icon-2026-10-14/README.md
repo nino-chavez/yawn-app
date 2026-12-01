@@ -6,6 +6,11 @@ Icon Composer document (`<letter>/<letter>.icon`) rendered by Apple's own
 looks are the system's, not an approximation.
 [`comparison.png`](comparison.png) shows all three side by side.
 
+> 2026-12-01: the two comparison sheets and the ten files under `renders/` left
+> the working tree and are in Git history. The `.icon` documents stay. See
+> [media-in-history.md](../../../media-in-history.md) for the commit and how to
+> read one.
+
 Yawn has no real icon yet. The Mac app's `icon.png` is a screenshot of the
 retired "local-meeting-notes" landing page, and the iPad research build has
 none. Whichever concept is selected could replace the Mac icon too; that is a
